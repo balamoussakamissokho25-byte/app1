@@ -1,0 +1,27 @@
+# This file configures the static analysis results for your project (errors,
+# warnings, and lints).
+#
+# This enables the 'recommended' set of lints from `package:lints`.
+# If you want a smaller set of lints you can change this to specify
+# 'package:lints/core.yaml'.
+
+include: package:lints/recommended.yaml
+
+# analyzer:
+#   exclude:
+#     - path/to/excluded/files/**
+#   errors:
+#     # Transformer un lint précis en erreur (exemple) :
+#     # unused_local_variable: error
+
+# Uncomment the following section to specify additional rules.
+
+# linter:
+#   rules:
+#     - camel_case_types
+
+# For more information about the core and recommended set of lints, see
+# https://dart.dev/go/core-lints
+
+# For additional information about configuring this file, see
+# https://dart.dev/tools/analysis
