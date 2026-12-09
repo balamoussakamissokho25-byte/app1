@@ -1,5 +1,5 @@
 import 'package:app1/models/models/etudiant.dart';
-import 'package:app1/models/services/api_sercvice.dart';
+import 'package:app1/models/services/api_service.dart';
 void main() async {
   print("Salut le monde !");
 
@@ -134,3 +134,4 @@ void main() async {
   for (var e in value) {
     print("Nom : ${e["name"]} Email : ${e["email"]} Username : ${e["username"]}");
   }
+}
